@@ -1,7 +1,10 @@
 pub mod alpn;
 pub mod connection_id;
 pub mod cookie;
+pub mod early_data;
 pub mod key_share;
+pub mod pre_shared_key;
+pub mod psk_key_exchange_modes;
 pub mod record_size_limit;
 pub mod server_name;
 pub mod signature_algorithms;

@@ -28,9 +28,14 @@ pub use extension::{Extension, ExtensionType};
 pub use extensions::alpn::ProtocolNameList;
 pub use extensions::connection_id::{ConnectionId, MAX_CID_LEN};
 pub(crate) use extensions::cookie::parse_cookie_extension;
+pub use extensions::early_data::EarlyData;
 pub use extensions::key_share::{
     KeyShareClientHello, KeyShareEntry, KeyShareHelloRetryRequest, KeyShareServerHello,
 };
+pub use extensions::pre_shared_key::{
+    PreSharedKeyClientHello, PreSharedKeyServerHello, PskBinderEntry, PskIdentity,
+};
+pub use extensions::psk_key_exchange_modes::{PskKeyExchangeMode, PskKeyExchangeModes};
 pub use extensions::record_size_limit::{
     MAX_RECORD_SIZE_LIMIT, MIN_RECORD_SIZE_LIMIT, RecordSizeLimit,
 };
